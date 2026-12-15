@@ -250,7 +250,7 @@ function Lava(pos, ch) {
 		this.repeatPos = pos;
 	}
 }
-Lava.prototype.type = "Lava";
+Lava.prototype.type = "lava";
 
 function Coin(pos) {
 	this.basePos = this.pos = pos;
@@ -289,7 +289,6 @@ function Level(plan) {
 				fieldType = "lava";
 			else if (ch === "v") {
 				fieldType = "lava";
-				console.log(fieldType);
 			}
 			gridLine.push(fieldType)
 		}
